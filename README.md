@@ -1,20 +1,7 @@
-# TGI-IBGE
-Repositório para guardar os códigos usados no TGI.
+# TGI-IBGE — IPCA-15 Analytics
 
-# IPCA15 Analytics
-npm install && npm run dev
-Dados em src/data.ts (IBGE, IPCA-15 out/2026). Atualize a cada divulgação ou integre a API SIDRA.
+O IPCA-15 Analytics é uma plataforma para ajudar a entender e acompanhar a inflação brasileira por meio do IPCA-15, indicador produzido pelo IBGE. O projeto reúne informações sobre o indicador em uma apresentação visual e acessível.
 
-## Atualização mensal do banco
+Com o projeto, as pessoas podem consultar indicadores econômicos, explorar os grupos de produtos e serviços que compõem o IPCA-15, conhecer como o índice é calculado e acessar fontes oficiais. A plataforma também inclui um painel interativo para explorar os dados.
 
-O GitHub Actions executa `Banco_de_Dados.py` no dia 15 de cada mês, às 12:00 UTC, e também pode ser iniciado manualmente pela aba **Actions**.
-
-Configure estes secrets do repositório em **Settings > Secrets and variables > Actions**:
-
-- `DB_USER`
-- `DB_PASSWORD`
-- `DB_HOST` (opcional; padrão TiDB Cloud)
-- `DB_PORT` (opcional; padrão `4000`)
-- `DB_NAME` (opcional; padrão `tgi_ibge`)
-
-O workflow usa o TiDB Cloud por padrão. Para execução local, defina `USAR_NUVEM=false` e configure as variáveis `DB_USER` e `DB_PASSWORD`.
+O projeto conta ainda com um processo automatizado que coleta dados da API do IBGE e os organiza em um banco de dados para análise.
