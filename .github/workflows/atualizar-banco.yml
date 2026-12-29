@@ -1,9 +1,9 @@
 name: Atualizar banco de dados do IBGE
 
-on:
-  schedule:
-    - cron: "0 12 15 * *"   # dia 15, 12:00 UTC (09:00 em Brasília)
-  workflow_dispatch:
+###on:
+  ###schedule:
+    ###- cron: "0 12 15 * *"   # dia 15, 12:00 UTC (09:00 em Brasília)
+  ###workflow_dispatch:
 
 permissions:
   contents: read
